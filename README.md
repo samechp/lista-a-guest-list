@@ -88,6 +88,11 @@ Mesa #1                                         <- la capacidad al pie en vez de
 Marta Diaz & Julian Ortiz                          encabezado
 ...
 Total: 11
+
+MESA 3                                          <- el número de silla al lado del
+1   Ana Gómez        16  Luis Pérez                nombre (a la izquierda o a la
+2   Carlos Soto      17  Marta Díaz                derecha); una mesa larga puede
+...                                                seguir en otro par de columnas
 ```
 
 Un bloque puede llamarse `NOVIOS (2)` en vez de `MESA n`: sus invitados entran sin número
